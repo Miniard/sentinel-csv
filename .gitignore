@@ -1,0 +1,15 @@
+# Dépendances (le projet n'en a aucune, mais au cas où)
+node_modules/
+
+# Netlify
+.netlify/
+
+# Systèmes de fichiers
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp

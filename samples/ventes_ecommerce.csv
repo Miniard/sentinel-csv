@@ -1,0 +1,252 @@
+date,commande_id,canal,categorie,produit,region,quantite,prix_unitaire,remise_pct,montant_ttc,statut,email_client
+2025-01-06,CMD-10240,Mobile,Accessoires,Câble USB-C 2m,PACA,2,133.12,0,319.49,Livrée,client.2131@exemple.fr
+2025-01-06,CMD-10241,Boutique,Accessoires,Câble USB-C 2m,Hauts-de-France,1,9.00,0,10.8,Annulée,client.8583@exemple.fr
+2025-01-06,CMD-10242,Marketplace,Audio,Casque sans fil,Nouvelle-Aquitaine,1,95.01,25,85.51,Expédiée,client.6122@exemple.fr
+2025-01-07,CMD-10243,Web,Téléphonie,Smartphone 128 Go,Bretagne,3,488.63,20,1407.25,Livrée,client.7768@exemple.fr
+2025-01-08,CMD-10244,Mobile,Maison connectée,Ampoule connectée,Nouvelle-Aquitaine,1,87.01,20,83.53,Livrée,client.9797@exemple.fr
+2025-01-08,CMD-10245,Mobile,Audio,Casque sans fil,Nouvelle-Aquitaine,2,188.10,0,451.44,Livrée,client.7486@exemple.fr
+2025-01-08,CMD-10246,Mobile,Informatique,Écran 27 pouces,Occitanie,2,649.27,5,1480.34,Annulée,client.2223@exemple.fr
+2025-01-09,CMD-10247,Web,Audio,Micro USB,Hauts-de-France,3,N/A,0,274.61,Livrée,client.2164@exemple.fr
+2025-01-09,CMD-10248,Boutique,Audio,Casque sans fil,Île-de-France,2,104.17,0,250.01,Retournée,client.1863@exemple.fr
+2025-01-10,CMD-10249,Web,Maison connectée,Thermostat intelligent,Auvergne-Rhône-Alpes,3,49.98,10,161.94,Livrée,client.4096@exemple.fr
+2025-01-10,CMD-10250,Boutique,Audio,Micro USB,PACA,3,155.44,0,559.58,Livrée,client.2314@exemple.fr
+2025-01-10,CMD-10251,Web,Maison connectée,Ampoule connectée,Bretagne,1,53.11,0,63.73,Livrée,client.8498@exemple.fr
+2025-01-11,CMD-10252,Mobile,Accessoires,Sac de transport,Nouvelle-Aquitaine,2,80.22,10,173.28,Livrée,client1234(at)exemple.fr
+2025-01-11,CMD-10253,Boutique,Informatique,"Ordinateur portable 14""",Hauts-de-France,2,707.72,0,1698.53,En préparation,client.1774@exemple.fr
+2025-01-12,CMD-10254,Boutique,Maison connectée,Ampoule connectée,Nouvelle-Aquitaine,4,141.98,0,681.5,Annulée,client.5059@exemple.fr
+2025-01-13,CMD-10255,Web,Téléphonie,Coque renforcée,Occitanie,1,401.66,25,361.49,Retournée,client.3860@exemple.fr
+2025-01-13,CMD-10256,Web,Informatique,Écran 27 pouces,Île-de-France,1,688.21,0,825.85,Expédiée,client.7378@exemple.fr
+2025-01-14,CMD-10257,Marketplace,Informatique,Écran 27 pouces,,7,598.06,10,4521.33,Expédiée,client.8948@exemple.fr
+2025-01-14,CMD-10258,Web,Téléphonie,Chargeur rapide 65W,Hauts-de-France,1,471.54,0,565.85,En préparation,client.5867@exemple.fr
+2025-01-15,CMD-10259,Web,Audio,Micro USB,Occitanie,3,151.63,5,518.57,Livrée,client.7399@exemple.fr
+2025-01-15,CMD-10260,Mobile,Accessoires,Souris ergonomique,Île-de-France,6,31.41,10,203.54,Retournée,client.1417@exemple.fr
+2025-01-16,CMD-10261,Mobile,Téléphonie,Coque renforcée,Occitanie,1,450.70,0,540.84,Livrée,client.1551@exemple.fr
+2025-01-16,CMD-10262,Mobile,Informatique,Clavier mécanique,Auvergne-Rhône-Alpes,3,gratuit,0,2559.46,Livrée,client.3677@exemple.fr
+2025-01-16,CMD-10263,Web,Informatique,"Ordinateur portable 14""",Île-de-France,3,528.63,0,1903.07,Expédiée,client.8865@exemple.fr
+2025-01-17,CMD-10264,Web,Maison connectée,Prise connectée,PACA,3,28.31,0,101.92,Retournée,client.1949@exemple.fr
+2025-01-17,CMD-10265,Boutique,Accessoires,Câble USB-C 2m,PACA,1,63.92,5,72.87,Livrée,client.8705@exemple.fr
+2025-01-17,CMD-10266,Web,Téléphonie,Coque renforcée,Auvergne-Rhône-Alpes,3,432.35,0,1556.46,Livrée,client.1267@exemple.fr
+2025-01-19,CMD-10267,Web,Téléphonie,Coque renforcée,Île-de-France,7,357.79,10,2704.89,Annulée,client.9042@exemple.fr
+2025-01-19,CMD-10268,Web,Téléphonie,Coque renforcée,Occitanie,2,409.91,0,983.78,Livrée,client.9988@exemple.fr
+2025-01-19,CMD-10269,Mobile,Téléphonie,Coque renforcée,Auvergne-Rhône-Alpes,1,415.35,25,,En préparation,client.6299@exemple.fr
+2025-01-20,CMD-10270,Mobile,Audio,Casque sans fil,Île-de-France,1,219.66,0,263.59,Retournée,client.1424@exemple.fr
+2025-01-20,CMD-10271,Web,Accessoires,Souris ergonomique,PACA,1,50.59,25,45.53,En préparation,client.3031@exemple.fr
+2025-01-21,CMD-10272,Boutique,informatique ,Chargeur rapide 65W,Île-de-France,2,476.30,10,1028.81,Livrée,client.7292@exemple.fr
+2025-01-21,CMD-10273,Mobile,Téléphonie,Chargeur rapide 65W,Hauts-de-France,2,412.90,0,990.96,En préparation,client.1032@exemple.fr
+2025-01-21,CMD-10274,Web,Téléphonie,Chargeur rapide 65W,Bretagne,1,407.84,0,489.41,Livrée,client.6371@exemple.fr
+2025-01-22,CMD-10275,Web,Téléphonie,Smartphone 128 Go,Grand Est,9,431.14,0,4656.31,Livrée,client.8871@exemple.fr
+2025-01-22,CMD-10276,Web,Audio,Casque sans fil,Nouvelle-Aquitaine,1,86.38,0,103.66,En préparation,client.9479@exemple.fr
+2025-01-22,CMD-10277,Mobile,Téléphonie,Chargeur rapide 65W,ile-de-france,9,294.94,10,2866.82,En préparation,client.8366@exemple.fr
+2025-01-23,CMD-10278,Boutique,Informatique,Clavier mécanique,PACA,2,642.36,25,1156.25,Livrée,client.4812@exemple.fr
+2025-01-23,CMD-10279,Boutique,Maison connectée,Prise connectée,PACA,8,9.00,0,86.4,Livrée,client.1507@exemple.fr
+2025-01-23,CMD-10280,Boutique,Accessoires,Sac de transport,Île-de-France,7,111.70,0,938.28,En préparation,client.6155@exemple.fr
+2025-01-23,CMD-10281,Web,Audio,Enceinte nomade,Bretagne,9,226.70,0,2448.36,Livrée,client.3894@exemple.fr
+2025-01-24,CMD-10282,Boutique,Maison connectée,Thermostat intelligent,Auvergne-Rhône-Alpes,3,9.00,0,32.4,Livrée,client.5028@exemple.fr
+2025-01-24,CMD-10283,Web,Maison connectée,Prise connectée,Île-de-France,2,80.04,10,172.89,Annulée,client.2632@exemple.fr
+2025-01-25,CMD-10284,Web,Téléphonie,Chargeur rapide 65W,Île-de-France,3,445.44,0,1603.58,Livrée,client.7673@exemple.fr
+2025-01-27,CMD-10285,Marketplace,Téléphonie,Coque renforcée,Île-de-France,3,385.54,0,1387.94,Livrée,client.9732@exemple.fr
+2025-01-27,CMD-10286,Web,Accessoires,Câble USB-C 2m,Occitanie,3,160.55,10,520.18,En préparation,client.4883@exemple.fr
+2025-01-28,CMD-10287,Marketplace,Téléphonie,Chargeur rapide 65W,,1,357.33,0,428.8,Livrée,client.8128@exemple.fr
+2025-01-28,CMD-10288,Web,Téléphonie,Smartphone 128 Go,Île-de-France,3,326.13,0,1174.07,Livrée,client.2049@exemple.fr
+2025-01-29,CMD-10289,Boutique,Informatique,Station d'accueil,PACA,2,538.39,0,1292.14,Livrée,client.7502@exemple.fr
+2025-01-30,CMD-10290,Marketplace,Informatique,"Ordinateur portable 14""",Auvergne-Rhône-Alpes,2,517.50,0,1242,Livrée,client.5807@exemple.fr
+2025-01-30,CMD-10291,Mobile,Maison connectée,Thermostat intelligent,Auvergne-Rhône-Alpes,3,125.33,0,451.19,Retournée,client.3669@exemple.fr
+2025-01-31,CMD-10292,Mobile,Téléphonie,Chargeur rapide 65W,Bretagne,2,479.22,0,1150.13,Livrée,client.9263@exemple.fr
+2025-01-31,CMD-10293,Marketplace,Maison connectée,Thermostat intelligent,Île-de-France,2,120.06,0,288.14,Livrée,client.2240@exemple.fr
+2025-01-31,CMD-10294,Web,Audio,Casque sans fil,Île-de-France,6,184.61,0,1329.19,Annulée,
+2025-02-01,CMD-10295,Web,Téléphonie,Coque renforcée,Île-de-France,2,426.46,0,1023.5,En préparation,client.4005@exemple.fr
+2025-02-02,CMD-10296,Marketplace,Téléphonie,Chargeur rapide 65W,Hauts-de-France,2,401.96,10,868.23,Livrée,client.8521@exemple.fr
+2025-02-02,CMD-10297,Web,Accessoires,Câble USB-C 2m,Auvergne-Rhône-Alpes,1,26.10,0,31.32,Retournée,client.4889@exemple.fr
+2025-02-02,CMD-10298,Web,Téléphonie,Coque renforcée,Auvergne-Rhône-Alpes,1,297.38,0,356.86,Livrée,client.5508@exemple.fr
+2025-02-03,CMD-10299,Mobile,Informatique,Station d'accueil,Auvergne-Rhône-Alpes,3,635.09,145,2286.32,Livrée,client.9172@exemple.fr
+2025-02-03,CMD-10300,Mobile,Téléphonie,Smartphone 128 Go,Occitanie,2,456.47,0,1095.53,Annulée,client.6157@exemple.fr
+2025-02-04,CMD-10301,Web,Accessoires,Souris ergonomique,Auvergne-Rhône-Alpes,1,9.00,0,10.8,Livrée,client.2096@exemple.fr
+2025-02-04,CMD-10302,Mobile,Informatique,"Ordinateur portable 14""",Auvergne-Rhône-Alpes,8,651.91,0,6258.34,Livrée,client.3531@exemple.fr
+2025-02-04,CMD-10303,Boutique,Audio,Enceinte nomade,PACA,2,111.68,0,268.03,Expédiée,client.6244@exemple.fr
+2025-02-05,CMD-10304,Mobile,Audio,Enceinte nomade,PACA,3,197.52,0,711.07,Annulée,client.5155@exemple.fr
+2025-02-05,CMD-10305,Mobile,Accessoires,Souris ergonomique,Bretagne,3,135.10,10,437.72,Livrée,client.2835@exemple.fr
+2025-02-05,CMD-10306,Web,Informatique,Écran 27 pouces,Auvergne-Rhône-Alpes,1,609.03,10,657.75,Expédiée,client.2874@exemple.fr
+2025-02-05,CMD-10307,Web,Téléphonie,Chargeur rapide 65W,Nouvelle-Aquitaine,1,378.03,0,453.64,Livrée,client.5265@exemple.fr
+2025-02-06,CMD-10308,Web,Téléphonie,Coque renforcée,Occitanie,2,420.49,10,908.26,Expédiée,client.1394@exemple.fr
+2025-02-06,CMD-10309,Web,Accessoires,Souris ergonomique,PACA,-3,33.65,0,80.76,Livrée,client.9648@exemple.fr
+2025-02-07,CMD-10310,Web,Maison connectée,Thermostat intelligent,Île-de-France,2,49.29,5,112.38,Livrée,client.2871@exemple.fr
+2025-02-07,CMD-10311,Boutique,Informatique,"Ordinateur portable 14""",Nouvelle-Aquitaine,6,605.88,0,4362.34,Expédiée,client.6084@exemple.fr
+2025-02-09,CMD-10312,Web,Accessoires,Sac de transport,Hauts-de-France,1,9.00,0,10.8,Livrée,client.8958@exemple.fr
+2025-02-10,CMD-10313,Web,Audio,Enceinte nomade,Bretagne,1,43.69,15,44.56,Expédiée,client.2334@exemple.fr
+2025-02-10,CMD-10314,Web,Téléphonie,Smartphone 128 Go,Île-de-France,3,341.45,0,1229.22,En préparation,client.1155@exemple.fr
+2025-02-10,CMD-10315,Boutique,Maison connectée,Ampoule connectée,Nouvelle-Aquitaine,3,9.00,0,32.4,Expédiée,client.7828@exemple.fr
+2025-02-11,CMD-10316,Web,Informatique,Clavier mécanique,,8,614.11,0,5895.46,Livrée,client.1004@exemple.fr
+2025-02-11,CMD-10317,Web,Audio,Casque sans fil,PACA,7,234.22,25,1475.59,Retournée,client.2064@exemple.fr
+2025-02-11,CMD-10318,Mobile,Téléphonie,Chargeur rapide 65W,Île-de-France,3,405.37,0,1459.33,En préparation,client.7699@exemple.fr
+2025-02-12,CMD-10319,Web,Téléphonie,Smartphone 128 Go,Nouvelle-Aquitaine,1,438.86,0,526.63,Annulée,client.5863@exemple.fr
+2025-02-12,CMD-10320,Web,Téléphonie,Smartphone 128 Go,Nouvelle-Aquitaine,2,463.89,25,835,Livrée,client.5166@exemple.fr
+2025-02-12,CMD-10321,Mobile,Téléphonie,Chargeur rapide 65W,Nouvelle-Aquitaine,3,412.36,0,1484.5,Livrée,client.3452@exemple.fr
+2025-02-13,CMD-10322,Mobile,Informatique,Station d'accueil,Hauts-de-France,1,572.56,0,687.07,En préparation,client.8307@exemple.fr
+2025-02-13,CMD-10323,Web,Maison connectée,Prise connectée,Bretagne,3,10.39,0,37.4,Livrée,client.7875@exemple.fr
+2025-02-13,CMD-10324,Mobile,Audio,Micro USB,ILE-DE-FRANCE,2,161.63,0,387.91,Livrée,client.3923@exemple.fr
+2025-02-14,CMD-10325,Mobile,Maison connectée,Thermostat intelligent,Bretagne,2,16.08,10,34.73,Livrée,client.9795@exemple.fr
+2025-02-14,CMD-10326,Web,Accessoires,Sac de transport,Île-de-France,2,9.00,0,21.6,Livrée,client.8810@exemple.fr
+2025-02-14,CMD-10327,Boutique,Informatique,Station d'accueil,Grand Est,7,602.60,20,4049.47,Livrée,client.7977@exemple.fr
+2025-02-15,CMD-10328,Web,Accessoires,Sac de transport,Île-de-France,3,35.07,0,126.25,Livrée,client.1946@exemple.fr
+2025-02-15,CMD-10329,Boutique,Audio,Micro USB,Grand Est,2,173.64,0,416.74,Annulée,client.9307@exemple.fr
+2025-02-15,CMD-10329,Boutique,Audio,Micro USB,Grand Est,2,173.64,0,416.74,Annulée,client.9307@exemple.fr
+2025-02-15,CMD-10330,Web,Audio,Enceinte nomade,Auvergne-Rhône-Alpes,3,190.02,0,684.07,Livrée,client.1974@exemple.fr
+2025-02-16,CMD-10331,Web,Accessoires,Souris ergonomique,Bretagne,3,9.00,0,32.4,Livrée,client.6332@exemple.fr
+2025-02-16,CMD-10332,Web,Accessoires,Câble USB-C 2m,Grand Est,4,45.90,0,220.32,Annulée,client.8395@exemple.fr
+2025-02-17,CMD-10333,Boutique,Maison connectée,Ampoule connectée,Nouvelle-Aquitaine,2,101.62,10,219.5,En préparation,client.9726@exemple.fr
+2025-02-17,CMD-10334,Mobile,Accessoires,Souris ergonomique,PACA,1,9.00,20,8.64,Livrée,client.1311@exemple.fr
+2025-02-17,CMD-10335,Marketplace,Audio,Enceinte nomade,Auvergne-Rhône-Alpes,8,212.88,0,2043.65,En préparation,client.5862@exemple.fr
+2025-02-18,CMD-10336,Mobile,Téléphonie,Smartphone 128 Go,PACA,1,430.87,0,517.04,En préparation,client.2845@exemple.fr
+2025-02-18,CMD-10337,Mobile,Accessoires,Câble USB-C 2m,Occitanie,1,9.00,0,10.8,Livrée,client.6305@exemple.fr
+2025-02-18,CMD-10338,Web,Accessoires,Souris ergonomique,Auvergne-Rhône-Alpes,3,84.92,0,305.71,Livrée,client.2230@exemple.fr
+2025-02-19,CMD-10339,Mobile,Audio,Enceinte nomade,Auvergne-Rhône-Alpes,3,174.41,0,627.88,Livrée,client.5034@exemple.fr
+2025-02-19,CMD-10340,Marketplace,Maison connectée,Prise connectée,Nouvelle-Aquitaine,1,9.00,0,10.8,Livrée,client.9375@exemple.fr
+2025-02-19,CMD-10341,Web,Accessoires,Câble USB-C 2m,Occitanie,1,68.75,5,48250,Retournée,client.4767@exemple.fr
+2025-02-20,CMD-10342,Web,Maison connectée,Ampoule connectée,Hauts-de-France,1,40.06,0,48.07,Livrée,client.5275@exemple.fr
+2025-02-20,CMD-10343,Web,Accessoires,Sac de transport,Grand Est,2,36.40,0,87.36,Retournée,client.2882@exemple.fr
+2025-02-20,CMD-10344,Web,Audio,Micro USB,Île-de-France,1,59.51,0,71.41,Annulée,client.2201@exemple.fr
+2025-02-20,CMD-10345,Web,Accessoires,Sac de transport,Occitanie,2,37.86,10,81.78,Annulée,client.6821@exemple.fr
+2025-02-20,CMD-10346,Web,Accessoires,Souris ergonomique,Occitanie,5,9.00,0,54,Livrée,client.5695@exemple.fr
+2025-02-20,CMD-10347,Mobile,Accessoires,Souris ergonomique,Auvergne-Rhône-Alpes,1,9.00,0,10.8,En préparation,client.8061@exemple.fr
+2025-02-20,CMD-10348,Web,Informatique,"Ordinateur portable 14""",Hauts-de-France,2,601.62,0,1443.89,Livrée,client.9361@exemple.fr
+2025-02-20,CMD-10349,Marketplace,Informatique,Écran 27 pouces,,3,743.18,25,2006.59,Expédiée,client.8064@exemple.fr
+2025-02-20,CMD-10350,Marketplace,Maison connectée,Thermostat intelligent,Île-de-France,3,10.52,0,37.87,Annulée,client.9173@exemple.fr
+2025-02-20,CMD-10351,Mobile,Téléphonie,Smartphone 128 Go,Bretagne,3,396.25,0,1426.5,Expédiée,client.1654@exemple.fr
+2025-02-20,CMD-10352,Mobile,Maison connectée,Ampoule connectée,Hauts-de-France,6,9.00,0,64.8,Livrée,client.9108@exemple.fr
+2025-02-20,CMD-10353,Boutique,Audio,Micro USB,Île-de-France,3,119.88,0,431.57,En préparation,client.8884@exemple.fr
+2025-02-20,CMD-10354,Mobile,Informatique,"Ordinateur portable 14""",Occitanie,2,629.78,0,1511.47,Livrée,client.1603@exemple.fr
+2025-02-20,CMD-10355,Web,Audio,Micro USB,Auvergne-Rhône-Alpes,2,53.44,0,128.26,Livrée,client.1649@exemple.fr
+2025-02-20,CMD-10356,Mobile,Maison connectée,Thermostat intelligent,Grand Est,3,130.40,0,469.44,Retournée,jean.dupont@
+2025-02-20,CMD-10357,Boutique,Téléphonie,Coque renforcée,Grand Est,3,452.19,0,1627.88,Livrée,client.3759@exemple.fr
+2025-02-21,CMD-10358,Web,Maison connectée,Ampoule connectée,Auvergne-Rhône-Alpes,3,48.80,5,166.9,Livrée,client.8936@exemple.fr
+2025-02-21,CMD-10359,Boutique,Audio,Enceinte nomade,Grand Est,3,9.00,0,32.4,En préparation,client.9888@exemple.fr
+2025-02-21,CMD-10360,Marketplace,Téléphonie,Chargeur rapide 65W,Grand Est,4,405.18,15,1653.13,Annulée,client.9093@exemple.fr
+2025-02-21,CMD-10361,Mobile,Informatique,"Ordinateur portable 14""",Auvergne-Rhône-Alpes,2,490.10,0,,Livrée,client.5788@exemple.fr
+2025-02-22,CMD-10362,Web,Accessoires,Souris ergonomique,Île-de-France,3,48.50,0,174.6,Annulée,client.1676@exemple.fr
+2025-02-22,CMD-10363,Web,Audio,Enceinte nomade,Hauts-de-France,3,160.43,5,548.67,En préparation,client.7518@exemple.fr
+2025-02-22,CMD-10364,Web,Informatique,Écran 27 pouces,Île-de-France,3,645.59,20,1859.3,Livrée,client.4520@exemple.fr
+2025-02-22,CMD-10365,Mobile,Téléphonie,Smartphone 128 Go,Bretagne,1,340.78,10,368.04,Expédiée,client.7577@exemple.fr
+2025-02-23,CMD-10366,Web,Téléphonie,Coque renforcée,Île-de-France,9,322.66,0,3484.73,Annulée,client.2084@exemple.fr
+2025-02-23,CMD-10367,Marketplace,Accessoires,Souris ergonomique,Bretagne,2,9.00,0,21.6,Livrée,client.5258@exemple.fr
+2025-02-23,CMD-10368,Web,Accessoires,Souris ergonomique,Grand Est,1,72.84,25,65.56,En préparation,client.5841@exemple.fr
+2025-02-24,CMD-10369,Web,Téléphonie,Chargeur rapide 65W,Île-de-France,3,364.33,10,1180.43,Expédiée,client.5111@exemple.fr
+2025-02-24,CMD-10370,Boutique,Accessoires,Câble USB-C 2m,Île-de-France,4,118.62,10,512.44,Expédiée,client.3541@exemple.fr
+2025-02-24,CMD-10371,Web,Maison connectée,Thermostat intelligent, Île-de-France ,2,12.27,0,29.45,En préparation,client.4484@exemple.fr
+2025-02-24,CMD-10372,Web,Audio,Casque sans fil,Île-de-France,1,136.55,25,122.9,Retournée,client.5754@exemple.fr
+2025-02-25,CMD-10373,Mobile,Accessoires,Souris ergonomique,Auvergne-Rhône-Alpes,2,192.70,0,462.48,Expédiée,client.6502@exemple.fr
+2025-02-25,CMD-10374,Mobile,Accessoires,Souris ergonomique,PACA,6,9.00,0,64.8,Livrée,client.9343@exemple.fr
+2025-02-26,CMD-10375,Web,Téléphonie,Chargeur rapide 65W,Bretagne,3,409.28,0,1473.41,Livrée,client.1172@exemple.fr
+2025-02-26,CMD-10376,Boutique,Téléphonie,Coque renforcée,Île-de-France,2,382.72,10,826.68,Livrée,client.8631@exemple.fr
+2025-02-26,CMD-10377,Marketplace,Accessoires,Câble USB-C 2m,PACA,1,9.00,0,10.8,Annulée,client.7475@exemple.fr
+2025-02-26,CMD-10378,Web,Téléphonie,Smartphone 128 Go,Auvergne-Rhône-Alpes,1,353.20,5,402.65,Livrée,client.5873@exemple.fr
+2025-02-27,CMD-10379,Marketplace,Informatique,Clavier mécanique,Île-de-France,2,521.75,0,1252.2,En préparation,client.7488@exemple.fr
+2025-02-27,CMD-10380,Web,Téléphonie,Smartphone 128 Go,Île-de-France,2,388.60,0,932.64,En préparation,client.7505@exemple.fr
+2025-02-27,CMD-10381,Web,Informatique,Écran 27 pouces,Hauts-de-France,2,sur devis,0,1528.85,Retournée,client.5947@exemple.fr
+2025-02-28,CMD-10382,Mobile,Maison connectée,Thermostat intelligent,Grand Est,2,89.43,10,193.17,Expédiée,client.7876@exemple.fr
+2025-02-28,CMD-10383,Marketplace,Informatique,Écran 27 pouces,,1,690.64,0,828.77,Expédiée,client.9399@exemple.fr
+2025-02-28,CMD-10384,Mobile,Audio,Micro USB,Grand Est,3,99.33,0,357.59,Livrée,client.8289@exemple.fr
+2025-02-28,CMD-10385,Web,Audio,Micro USB,PACA,3,126.59,15,387.37,Livrée,client.5108@exemple.fr
+2025-03-01,CMD-10386,Web,Téléphonie,Coque renforcée,Hauts-de-France,2,350.67,25,631.21,Livrée,client.6704@exemple.fr
+2025-03-02,CMD-10387,Web,Maison connectée,Prise connectée,Hauts-de-France,1,70.97,0,85.16,Livrée,client.6830@exemple.fr
+2025-03-02,CMD-10388,Marketplace,Accessoires,Souris ergonomique,Occitanie,3,129.49,0,466.16,Livrée,client.8130@exemple.fr
+2025-03-02,CMD-10389,Marketplace,Accessoires,Sac de transport,Île-de-France,2,40.98,10,88.52,En préparation,client.1528@exemple.fr
+2025-03-03,CMD-10390,Web,Audio,Casque sans fil,Bretagne,1,116.88,0,140.26,Expédiée,client.4576@exemple.fr
+2025-03-03,CMD-10391,Web,Accessoires,Sac de transport,PACA,3,9.00,15,27.54,Livrée,client.3752@exemple.fr
+2025-03-03,CMD-10392,Mobile,Accessoires,Sac de transport,Auvergne-Rhône-Alpes,1,9.00,0,10.8,Retournée,client.9323@exemple.fr
+2025-03-03,CMD-10393,Web,Accessoires,Souris ergonomique,PACA,0,202.45,0,242.94,Livrée,client.4930@exemple.fr
+2025-03-03,CMD-10394,Web,Accessoires,Sac de transport,PACA,1,9.00,0,10.8,Livrée,client.4130@exemple.fr
+2025-03-04,CMD-10395,Mobile,Téléphonie,Smartphone 128 Go,PACA,2,454.63,0,1091.11,En préparation,client.6150@exemple.fr
+2025-03-04,CMD-10396,Web,Audio,Enceinte nomade,Occitanie,2,102.56,0,246.14,Livrée,client.7691@exemple.fr
+2025-03-04,CMD-10397,Web,Audio,Casque sans fil,Île-de-France,1,120.78,0,144.94,En préparation,client.4193@exemple.fr
+2025-03-05,CMD-10398,Web,Téléphonie,Chargeur rapide 65W,Hauts-de-France,2,376.14,15,767.33,Retournée,client.7026@exemple.fr
+2025-03-05,CMD-10399,Boutique,Informatique,Clavier mécanique,Bretagne,1,672.05,0,806.46,Livrée,client.2284@exemple.fr
+2025-03-05,CMD-10400,Web,Informatique,Station d'accueil,Île-de-France,3,593.06,0,2135.02,Livrée,client.9364@exemple.fr
+2025-03-05,CMD-10401,Web,Accessoires,Sac de transport,PACA,1,20.96,25,18.86,En préparation,client.9549@exemple.fr
+2025-03-06,CMD-10402,Mobile,Téléphonie,Chargeur rapide 65W,Île-de-France,2,552.89,0,1326.94,En préparation,client.9154@exemple.fr
+2025-03-06,CMD-10403,Mobile,Accessoires,Câble USB-C 2m,Auvergne-Rhône-Alpes,3,9.00,0,32.4,En préparation,
+2025-03-06,CMD-10404,Web,Informatique,Écran 27 pouces,Île-de-France,3,538.23,0,1937.63,Annulée,client.4741@exemple.fr
+2025-03-06,CMD-10405,Boutique,Téléphonie,Coque renforcée,PACA,3,372.42,0,1340.71,Livrée,client.3669@exemple.fr
+2025-03-07,CMD-10406,Web,Audio,Enceinte nomade,Île-de-France,2,161.43,15,329.32,Livrée,client.9940@exemple.fr
+2025-03-07,CMD-10407,Boutique,Informatique,"Ordinateur portable 14""",Grand Est,7,559.34,0,4698.46,Retournée,client.1606@exemple.fr
+2027-11-04,CMD-10408,Boutique,Audio,Casque sans fil,Île-de-France,1,148.98,0,178.78,Expédiée,client.8367@exemple.fr
+2025-03-07,CMD-10409,Boutique,Téléphonie,Coque renforcée,Île-de-France,2,344.32,0,826.37,Livrée,client.9262@exemple.fr
+2025-03-09,CMD-10410,Web,Informatique,Écran 27 pouces,PACA,3,524.59,0,1888.52,Livrée,client.1574@exemple.fr
+2025-03-09,CMD-10411,Mobile,Téléphonie,Smartphone 128 Go,PACA,7,432.64,15,3089.05,Livrée,client.9245@exemple.fr
+2025-03-10,CMD-10412,Marketplace,Audio,Enceinte nomade,Hauts-de-France,1,210.22,0,252.26,En préparation,client.7361@exemple.fr
+2025-03-10,CMD-10413,Web,Audio,Casque sans fil,PACA,3,41.72,10,135.17,Expédiée,client.5448@exemple.fr
+2025-03-10,CMD-10414,Web,Audio,Casque sans fil,Hauts-de-France,2,68.90,10,148.82,En préparation,client.3416@exemple.fr
+2025-03-10,CMD-10415,Mobile,Accessoires,Souris ergonomique,Île-de-France,3,34.63,25,93.5,Livrée,client.7018@exemple.fr
+2025-03-11,CMD-10416,Web,Audio,Casque sans fil,Ile de France,1,140.74,0,168.89,Annulée,client.2716@exemple.fr
+2025-03-11,CMD-10417,Web,Téléphonie,Chargeur rapide 65W,Grand Est,2,373.76,10,807.32,Expédiée,client.4995@exemple.fr
+2025-03-11,CMD-10418,Web,Accessoires,Sac de transport,Occitanie,3,9.00,0,32.4,Expédiée,client.3815@exemple.fr
+2025-03-11,CMD-10419,Web,Accessoires,Souris ergonomique,PACA,1,9.00,0,10.8,Livrée,client.9673@exemple.fr
+2025-03-12,CMD-10420,Marketplace,Audio,Enceinte nomade,Île-de-France,7,130.17,0,1093.43,Retournée,client.3176@exemple.fr
+2025-03-12,CMD-10421,Mobile,Informatique,Station d'accueil,Nouvelle-Aquitaine,3,558.96,0,2012.26,Expédiée,client.3321@exemple.fr
+2025-03-12,CMD-10422,Web,Téléphonie,Smartphone 128 Go,Nouvelle-Aquitaine,6,465.31,0,3350.23,Annulée,client.7630@exemple.fr
+2025-03-12,CMD-10423,Web,Accessoires,Câble USB-C 2m,Nouvelle-Aquitaine,6,13.02,0,93.74,Retournée,client.4624@exemple.fr
+2025-03-12,CMD-10423,Web,Accessoires,Câble USB-C 2m,Nouvelle-Aquitaine,6,13.02,0,93.74,Retournée,client.4624@exemple.fr
+2025-03-13,CMD-10424,Web,Maison connectée,Thermostat intelligent,Bretagne,1,113.81,15,116.09,Annulée,client.6114@exemple.fr
+2025-03-13,CMD-10425,Marketplace,Maison connectée,Thermostat intelligent,Grand Est,7,9.00,0,75.6,Expédiée,client.2551@exemple.fr
+2025-03-13,CMD-10426,Boutique,Téléphonie,Smartphone 128 Go,Grand Est,1,449.83,10,485.82,Livrée,client.8312@exemple.fr
+2025-03-14,CMD-10427,Mobile,Téléphonie,Coque renforcée,Île-de-France,1,422.10,0,506.52,Annulée,client.9677@exemple.fr
+2025-03-14,CMD-10428,Mobile,Informatique,Clavier mécanique,Bretagne,2,596.76,0,1432.22,Livrée,client.4016@exemple.fr
+2025-03-14,CMD-10429,Mobile,Accessoires,Sac de transport,Occitanie,1,9.00,0,10.8,Livrée,client.1186@exemple.fr
+2025-03-14,CMD-10430,Mobile,Audio,Enceinte nomade,,2,43.97,25,79.15,Retournée,client.6906@exemple.fr
+2025-03-14,CMD-10431,Web,Maison connectée,Ampoule connectée,Hauts-de-France,4,17.64,0,84.67,Retournée,client.3963@exemple.fr
+2025-03-14,CMD-10432,Web,Audio,Casque sans fil,Auvergne-Rhône-Alpes,3,90.51,25,244.38,Annulée,client.7317@exemple.fr
+2025-03-15,CMD-10433,Marketplace,Téléphonie,Smartphone 128 Go,Grand Est,3,447.26,0,1610.14,Annulée,client.1995@exemple.fr
+2025-03-15,CMD-10434,Web,Accessoires,Sac de transport,Île-de-France,2,30.08,0,72.19,Livrée,client.2323@exemple.fr
+2025-03-16,CMD-10435,Web,Maison connectée,Thermostat intelligent,Île-de-France,4,39.80,0,191.04,Livrée,client.6704@exemple.fr
+2025-03-16,CMD-10436,Boutique,Audio,Casque sans fil,Nouvelle-Aquitaine,2,165.20,25,297.36,Retournée,client.9078@exemple.fr
+2025-03-17,CMD-10437,Web,Accessoires,Câble USB-C 2m,Auvergne-Rhône-Alpes,3,9.00,0,32.4,Expédiée,client.5443@exemple.fr
+2025-03-17,CMD-10438,Boutique,Téléphonie,Coque renforcée,Occitanie,9,494.62,0,5341.9,En préparation,client.4107@exemple.fr
+2025-03-17,CMD-10439,Mobile,Informatique,"Ordinateur portable 14""",Bretagne,1,684.83,0,821.8,Livrée,client.6076@exemple.fr
+2025-03-17,CMD-10440,Web,Audio,Enceinte nomade,Occitanie,7,121.80,0,1023.12,Livrée,client.5011@exemple.fr
+2025-03-17,CMD-10441,Mobile,Maison connectée,Ampoule connectée,Île-de-France,1,34.20,5,38.99,Livrée,client.6761@exemple.fr
+2025-03-18,CMD-10442,Boutique,Informatique,Écran 27 pouces,Bretagne,9,562.13,0,6071,Retournée,client.4185@exemple.fr
+2025-03-18,CMD-10443,Mobile,Téléphonie,Coque renforcée,Grand Est,2,508.00,5,1158.24,Annulée,client.8597@exemple.fr
+2025-03-18,CMD-10444,Marketplace,Téléphonie,Chargeur rapide 65W,Nouvelle-Aquitaine,1,452.97,0,543.56,Livrée,client.7611@exemple.fr
+2025-03-18,CMD-10445,Marketplace,Accessoires,Sac de transport,Hauts-de-France,2,12.22,0,,Livrée,client.8489@exemple.fr
+2025-03-18,CMD-10446,Web,Accessoires,Câble USB-C 2m,Auvergne-Rhône-Alpes,3,80.34,25,216.92,Livrée,client.1344@exemple.fr
+2025-03-19,CMD-10447,Boutique,Audio,Casque sans fil,Nouvelle-Aquitaine,7,172.97,0,1452.95,Livrée,client.6330@exemple.fr
+2025-03-19,CMD-10448,Web,Téléphonie,Smartphone 128 Go,Nouvelle-Aquitaine,3,390.52,0,1405.87,En préparation,client.4033@exemple.fr
+2025-03-19,CMD-10449,Web,Audio,Micro USB,Île-de-France,1,65.86,0,79.03,Annulée,client.9536@exemple.fr
+2025-03-19,CMD-10450,Mobile,Informatique,Clavier mécanique,Île-de-France,2,654.77,20,1257.16,Livrée,client.9917@exemple.fr
+2025-03-20,CMD-10451,Boutique,Informatique,"Ordinateur portable 14""",Nouvelle-Aquitaine,1,669.67,25,602.7,Livrée,client.8380@exemple.fr
+2025-03-20,CMD-10452,Mobile,Téléphonie,Chargeur rapide 65W,Île-de-France,1,405.44,0,486.53,Retournée,client.8395@exemple.fr
+2025-03-20,CMD-10453,Web,Audio,Micro USB,Occitanie,4,38.52,0,61980,En préparation,client.3517@exemple.fr
+2025-03-20,CMD-10454,Mobile,Téléphonie,Chargeur rapide 65W,Bretagne,2,484.25,15,987.87,Livrée,client.4093@exemple.fr
+2025-03-21,CMD-10455,Boutique,Maison connectée,Prise connectée,Île-de-France,3,86.36,0,310.9,Expédiée,client.8532@exemple.fr
+2025-03-21,CMD-10456,Boutique,Maison connectée,Prise connectée,Île-de-France,3,12.21,0,43.96,Retournée,client.5128@exemple.fr
+2025-03-21,CMD-10457,Boutique,Informatique,"Ordinateur portable 14""",Île-de-France,2,592.08,0,1420.99,Livrée,client.2382@exemple.fr
+2025-03-21,CMD-10458,Web,Accessoires,Souris ergonomique,,1,46.74,0,56.09,Livrée,client.6912@exemple.fr
+2025-03-21,CMD-10459,Web,Informatique,"Ordinateur portable 14""",Nouvelle-Aquitaine,2,588.40,0,1412.16,Livrée,client.4732@exemple.fr
+2025-03-22,CMD-10460,Boutique,Téléphonie,Chargeur rapide 65W,Île-de-France,2,486.99,10,1051.9,Livrée,client.8878@exemple.fr
+2025-03-22,CMD-10461,Web,Téléphonie,Smartphone 128 Go,Île-de-France,3,508.24,0,1829.66,Livrée,client.7642@exemple.fr
+2025-03-23,CMD-10462,Mobile,Accessoires,Souris ergonomique,Île-de-France,2,9.00,0,21.6,Retournée,client.5589@exemple.fr
+2025-03-23,CMD-10463,Marketplace,Accessoires,Souris ergonomique,Île-de-France,3,157.11,15,480.76,En préparation,client.2329@exemple.fr
+2025-03-24,CMD-10464,Marketplace,Informatique,Écran 27 pouces,PACA,1,631.02,0,757.22,Livrée,client.4038@exemple.fr
+2025-03-24,CMD-10465,Boutique,Maison connectée,Prise connectée,Île-de-France,1,9.00,0,10.8,Livrée,contact@@exemple.fr
+2025-03-24,CMD-10466,Boutique,Accessoires,Câble USB-C 2m,Nouvelle-Aquitaine,1,9.00,5,10.26,Livrée,client.9195@exemple.fr
+2025-03-24,CMD-10467,Marketplace,Accessoires,Sac de transport,Occitanie,1,17.37,0,20.84,Livrée,client.4791@exemple.fr
+2025-03-24,CMD-10468,Web,Accessoires,Sac de transport,PACA,1,9.00,0,10.8,En préparation,client.3099@exemple.fr
+2025-03-25,CMD-10469,Web,Audio,Micro USB,Île-de-France,3,157.77,0,567.97,Livrée,client.7626@exemple.fr
+2025-03-25,CMD-10470,Web,Audio,Enceinte nomade,Nouvelle-Aquitaine,2,137.50,0,330,Livrée,client.7865@exemple.fr
+2025-03-25,CMD-10471,Mobile,Audio,Casque sans fil,Hauts-de-France,1,45.42,10,49.05,Livrée,client.1466@exemple.fr
+2025-03-25,CMD-10472,Web,Informatique,Clavier mécanique,PACA,3,658.42,5,2251.8,Livrée,client.9264@exemple.fr
+2025-03-26,CMD-10473,Web,Accessoires, Clavier mécanique,Île-de-France,2,49.69,0,119.26,Retournée,client.4924@exemple.fr
+2025-03-26,CMD-10474,Mobile,Audio,Casque sans fil,Hauts-de-France,2,102.99,25,185.38,Expédiée,client.6734@exemple.fr
+2025-03-26,CMD-10475,Web,Audio,Enceinte nomade,Bretagne,1,95.31,10,102.93,Livrée,client.7889@exemple.fr
+2025-03-27,CMD-10476,Web,Téléphonie,Smartphone 128 Go,Nouvelle-Aquitaine,2,355.76,0,853.82,En préparation,client.8011@exemple.fr
+2025-03-27,CMD-10477,Web,Audio,Enceinte nomade,Île-de-France,3,157.73,0,567.83,Livrée,client.8482@exemple.fr
+2025-03-27,CMD-10478,Mobile,Audio,Casque sans fil,PACA,1,158.37,0,190.04,Livrée,client.6267@exemple.fr
+2025-03-27,CMD-10479,Mobile,Maison connectée,Ampoule connectée,Grand Est,3,54.30,0,195.48,Livrée,client.3510@exemple.fr
+2025-03-28,CMD-10480,Web,Téléphonie,Chargeur rapide 65W,Nouvelle-Aquitaine,3,332.20,0,1195.92,Livrée,client.8548@exemple.fr
+2025-03-28,CMD-10481,Boutique,Audio,Micro USB,Île-de-France,3,111.90,0,402.84,Livrée,client.3890@exemple.fr
+2025-03-28,CMD-10482,Boutique,Audio,Casque sans fil,Auvergne-Rhône-Alpes,1,32.84,20,31.53,Livrée,client.9897@exemple.fr
+2025-03-28,CMD-10483,Marketplace,Téléphonie,Chargeur rapide 65W,PACA,1,414.05,0,496.86,Retournée,client.4530@exemple.fr
+2025-03-28,CMD-10484,Web,Maison connectée,Thermostat intelligent,Île-de-France,3,22.50,0,81,Livrée,client.9164@exemple.fr
+2025-03-29,CMD-10485,Mobile,Maison connectée,Thermostat intelligent,Nouvelle-Aquitaine,1,23.21,25,20.89,En préparation,client.9074@exemple.fr
+2025-03-30,CMD-10486,Mobile,Maison connectée,Prise connectée,Grand Est,6,76.21,0,548.71,Livrée,client.8140@exemple.fr
+2025-03-30,CMD-10487,Web,Audio,Enceinte nomade,Occitanie,9,153.44,0,1657.15,Expédiée,client.2712@exemple.fr
+2025-01-30,CMD-10290,Marketplace,Informatique,"Ordinateur portable 14""",Auvergne-Rhône-Alpes,2,517.50,0,1242,Livrée,client.5807@exemple.fr

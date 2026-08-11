@@ -1,0 +1,97 @@
+matricule,nom_complet,departement,poste,type_contrat,date_embauche,salaire_brut_annuel,temps_travail_pct,manager,site
+MAT-1001,Adam Benali,RH,HRBP,CDD,2024-11-24,47600,100,Amine Lefèvre,Télétravail
+MAT-1002,Nadia Fontaine,Marketing,Growth manager,CDI,2023-06-23,57500,100,Aya Nguyen,Lyon
+MAT-1003,Chloé Rossi,Marketing,Growth manager,CDI,2019-04-25,47200,100,Jade Benali,Télétravail
+MAT-1004,Lina Girard,Ventes,SDR,Stage,2021-08-05,56900,100,Lucas Lefèvre,Paris
+MAT-1005,Rayan Nguyen,Finance,Contrôleur de gestion,CDD,2019-06-07,58900,100,Aya Nguyen,Nantes
+MAT-1006,Jade Fontaine,RH,Chargé de recrutement,CDI,2025-02-08,31600,100,Nadia Klein,Lyon
+MAT-1007,Yanis Fontaine,Ingénierie,Développeur front-end,CDI,2020-10-26,48400,100,Lucas Marchand,Télétravail
+MAT-1008,Aya Haddad,Ingénierie,Développeur front-end,Stage,2021-08-16,48100,100,Sofia Bernard,Lyon
+MAT-1009,Camille Girard,Ingénierie,Développeur back-end,CDI,2019-05-01,53300,100,Aya Lefèvre, Paris
+MAT-1010,Noah Lefèvre,Ingénierie,Data engineer,CDI,2023-01-08,44200,100,Aya Perrin,Télétravail
+MAT-1011,Mehdi Silva,Produit,Product designer,CDI,2020-05-06,65000,100,Jade Perrin,Paris
+MAT-1012,Lina Nguyen,Support,Chargé de support,Stage,2024-02-02,47700,100,Lucas Fontaine,Nantes
+MAT-1012,Noah Haddad,Produit,Product manager,Alternance,2024-11-26,59200,100,Léa Marchand,Lyon
+MAT-1014,Yanis Benali,Ventes,Responsable grands comptes,CDI,2021-07-31,37300,90,Inès Silva,Nantes
+MAT-1015,Sofia Silva,Produit,Product manager,CDI,2024-02-15,63700,100,Camille Bernard,Paris
+MAT-1016,Amine Bernard,Produit,Product manager,Stage,2021-11-23,56700,100,Inès Lefèvre,Lyon
+MAT-1017,Inès Benali,RH,Chargé de recrutement,CDI,2023-09-23,38200,100,Aya Girard,Nantes
+MAT-1018,Chloé Nguyen,Marketing,Growth manager,Alternance,2023-06-01,45100,100,Mehdi Klein,Nantes
+MAT-1019,Mehdi Lefèvre,Support,Responsable support,Alternance,2018-09-16,9200,100,Yanis Benali,Télétravail
+MAT-1020,Sarah Klein,Marketing,Growth manager,Stage,2019-08-12,32400,100,Amine Bernard,Paris
+MAT-1021,Rayan Lefèvre,Finance,Contrôleur de gestion,CDI,2020-07-07,37900,100,Nadia Dubois,Paris
+MAT-1022,Camille Benali,Produit,Product manager,CDI,2018-08-25,55400,100,Jade Benali,Paris
+MAT-1023,Lucas Fontaine,RH,Chargé de recrutement,CDI,2019-03-01,44600,100,Théo Haddad,Télétravail
+MAT-1024,Amine Perrin,Support,Responsable support,Stage,2023-05-01,30700,100,Nadia Perrin,Paris
+MAT-1025,Sofia Klein,ingenierie,SRE,CDI,2018-09-02,52500,100,Amine Lefèvre,Nantes
+MAT-1026,Mehdi Marchand,Support,Responsable support,Stage,2020-04-14,29300,60,Amine Fontaine,Paris
+MAT-1027,Adam Girard,Ingénierie,SRE,Alternance,2022-11-03,60000,100,Chloé Rossi,Paris
+MAT-1028,Adam Klein,Finance,Contrôleur de gestion,CDD,2018-07-04,45100,100,Jade Girard,Télétravail
+MAT-1029,Léa Girard,Ingénierie,Développeur back-end,CDI,2022-12-21,49900,100,Chloé Perrin,Télétravail
+MAT-1030,Adam Haddad,Produit,Product manager,CDI,2024-03-11,,100,Léa Perrin,Paris
+MAT-1031,Mehdi Rossi,Produit,Product manager,CDI,2024-04-17,57100,100,Sarah Lefèvre,Lyon
+MAT-1032,Chloé Marchand,RH,HRBP,Alternance,2019-04-08,33700,100,Noah Moreau,Lyon
+MAT-1033,Rayan Benali,Ingénierie,SRE,Alternance,2022-05-09,52900,100,Théo Rossi,Paris
+MAT-1034,Amine Benali,RH,HRBP,CDI,2021-01-11,43500,100,Théo Moreau,Lyon
+MAT-1035,Chloé Rossi,Ventes,Responsable grands comptes,CDI,2018-02-20,53600,100,Noah Klein,Paris
+MAT-1036,Lina Haddad,Ventes,Responsable grands comptes,Alternance,2021-04-03,47000,100,Mehdi Haddad,Nantes
+MAT-1037,Inès Benali,Support,Responsable support,Alternance,2023-06-15,26900,80,Noah Girard,Nantes
+MAT-1038,Yanis Haddad,Ventes,Responsable grands comptes,CDI,2018-10-09,46900,100,Sarah Girard,Lyon
+MAT-1039,Noah Haddad,Ingénierie,Développeur front-end,CDI,2018-09-15,53400,100,Camille Benali,Lyon
+MAT-1040,Lina Silva,Ingénierie,Développeur back-end,CDD,2019-01-01,54600,100,Amine Perrin,Lyon
+MAT-1041,Yanis Haddad,Produit,Product manager,CDI,2022-11-13,412000,100,Jade Dubois,Télétravail
+MAT-1042,Camille Marchand,Marketing,Content manager,CDI,2019-06-26,51000,100,Amine Lefèvre,Lyon
+MAT-1043,Mehdi Benali,Support,Responsable support,CDD,2019-06-09,27500,100,Inès Klein,Nantes
+MAT-1044,Camille Bernard,Finance,Contrôleur de gestion,CDI,2021-05-21,45200,100,Léa Moreau,Paris
+MAT-1045,Noah Girard,Finance,Contrôleur de gestion,CDI,2018-11-20,50100,100,Chloé Silva,Télétravail
+MAT-1046,Sarah Silva,RH,HRBP,CDI,2022-07-14,36800,100,Camille Rossi,Lyon
+MAT-1047,Nadia Dubois,Marketing,Content manager,CDI,2024-11-05,45000,0,Sofia Dubois,Télétravail
+MAT-1048,Inès Haddad,Marketing,Growth manager,CDI,2023-03-20,39800,100,Nadia Silva,Paris
+MAT-1049,Sofia Lefèvre,Marketing,Growth manager,CDI,2022-12-20,41400,80,Sofia Dubois,Nantes
+MAT-1050,Nadia Fontaine,Ingénierie,Data engineer,CDI,2024-01-27,76700,100,Sarah Nguyen,Nantes
+MAT-1051,Théo Girard,Ingénierie,Développeur back-end,Stage,2021-06-28,55500,100,Nadia Silva,Paris
+MAT-1052,Yanis Bernard,Ventes,SDR,CDI,2018-04-09,50500,100,Lucas Moreau,Télétravail
+MAT-1053,Sarah Nguyen,INGENIERIE,Data engineer,CDI,2021-05-23,62200,100,Mehdi Moreau,Lyon
+MAT-1054,Sofia Haddad,Finance,Contrôleur de gestion,CDI,2020-09-27,58900,100,Léa Benali,Nantes
+MAT-1055,Rayan Benali,Ingénierie,SRE,CDI,2019-04-10,52300,100,Yanis Rossi,Nantes
+MAT-1056,Aya Bernard,RH,HRBP,CDI,2019-09-29,41600,100,Chloé Rossi,Télétravail
+MAT-1057,Amine Benali,RH,Chargé de recrutement,CDD,2019-05-22,50400,100,Adam Benali,Nantes
+MAT-1057,Jade Girard,Marketing,Growth manager,Stage,2023-05-27,45000,100,Théo Girard,Paris
+MAT-1059,Lina Benali,Ingénierie,Développeur back-end,Stage,2020-12-11,53800,100,Chloé Fontaine,Lyon
+MAT-1060,Théo Klein,Ingénierie,SRE,CDI,2019-06-18,49400,100,Inès Moreau,Nantes
+MAT-1061,Inès Klein,Ingénierie,Data engineer,CDI,2022-05-22,46300,100,Théo Marchand,Paris
+MAT-1062,Nadia Perrin,Ventes,SDR,Alternance,2025-01-27,,100,Adam Nguyen,Paris
+MAT-1063,Camille Lefèvre,Ventes,Responsable grands comptes,Alternance,2023-12-04,35400,100,Amine Girard,Paris
+MAT-1064,Amine Girard,RH,HRBP,CDI,2022-11-17,41900,80,Aya Dubois,Nantes
+MAT-1065,Jade Dubois,Finance,Contrôleur de gestion,CDD,2018-06-30,44800,100,Lina Nguyen,Nantes
+MAT-1066,Sofia Bernard,Ingénierie,Développeur back-end,CDI,2023-12-21,61200,100,Jade Klein,Paris
+MAT-1067,Yanis Haddad,Ventes,Account executive,Stage,2022-10-14,46700,100,Camille Silva,Nantes
+MAT-1068,Lucas Fontaine,Finance,Contrôleur de gestion,CDI,2024-02-15,51000,90,Adam Bernard,Paris
+MAT-1069,Aya Bernard,Ventes,SDR,CDI,2018-06-24,48800,100,Jade Klein,Télétravail
+MAT-1070,Yanis Marchand,Ingénierie,SRE,Stage,2019-10-22,64800,100,Mehdi Klein,Paris
+MAT-1071,Léa Girard,Ingénierie,Data engineer,Alternance,2027-04-01,43900,90,Jade Girard,Paris
+MAT-1072,Yanis Rossi,Support,Chargé de support,CDI,2025-01-13,44600,100,Lina Fontaine,Nantes
+MAT-1073,Chloé Lefèvre,Support,Responsable support,CDI,2020-06-30,36800,80,Aya Lefèvre,Télétravail
+MAT-1074,Lucas Rossi,Finance,Comptable,CDI,2022-06-25,46500,100,Chloé Silva,Télétravail
+MAT-1075,Mehdi Silva,Finance,Comptable,Stage,2019-03-16,44400,100,Camille Perrin,Paris
+MAT-1076,Lucas Fontaine,Produit,Product manager,CDI,2023-03-17,52200,100,Adam Rossi,Paris
+MAT-1077,Noah Lefèvre,Ventes,SDR,CDI,2021-05-12,51000,100,Inès Klein,Nantes
+MAT-1078,Mehdi Marchand,Produit,Product manager,CDI,2022-10-08,52800,90,Amine Benali,Lyon
+MAT-1079,Mehdi Nguyen,Ingénierie,Développeur back-end,CDI,2018-12-18,54200,100,Sarah Moreau,Paris
+MAT-1080,Sofia Bernard,Ventes,Account executive,CDI,2020-08-07,37400,100,Sarah Klein,Lyon
+MAT-1081,Sarah Lefèvre,RH,HRBP,CDI,2024-09-08,47900,100,Jade Haddad,Télétravail
+MAT-1082,Camille Silva,Ingéniérie,Chargé de support,CDI,2022-09-04,31500,100,Camille Lefèvre,Paris
+MAT-1083,Théo Girard,Ingénierie,Développeur front-end,CDD,2018-01-12,41700,100,Noah Fontaine,Télétravail
+MAT-1084,Léa Rossi,Ingénierie,Data engineer,CDI,2023-06-21,43200,100,Lina Bernard,Lyon
+MAT-1085,Théo Dubois,Ventes,Account executive,CDI,2019-11-12,41900,90,Yanis Marchand,Paris
+MAT-1086,Nadia Moreau,Support,Responsable support,Stage,2022-02-16,26500,100,Rayan Marchand,Paris
+MAT-1087,Noah Moreau,Marketing,Content manager,CDI,2020-06-15,48700,100,Léa Moreau,Télétravail
+MAT-1088,Aya Silva,Marketing,Growth manager,CDI,2021-08-09,61900,100,Lucas Nguyen,Télétravail
+MAT-1089,Yanis Lefèvre,Finance,Contrôleur de gestion,CDI,2019-12-06,54400,100,Adam Lefèvre,Paris
+MAT-1090,Amine Benali,Ventes,Account executive,CDI,2023-10-16,42800,100,Nadia Girard,Paris
+MAT-1091,Mehdi Benali,Ventes,Responsable grands comptes,Alternance,2020-07-26,38500,100,Chloé Fontaine,Paris
+MAT-1092,Léa Rossi,Finance,Contrôleur de gestion,CDI,2023-08-25,49600,100,Jade Dubois,Lyon
+MAT-1093,Mehdi Perrin,Ingénierie,Data engineer,Stage,2019-10-12,53100,100,Adam Fontaine,Nantes
+MAT-1094,Noah Moreau,RH,HRBP,CDI,2018-06-14,47800,100,Amine Silva,Paris
+MAT-1095,Adam Moreau,Ingénierie,Data engineer,CDI,2018-11-11,55300,100,Jade Perrin,Nantes
+MAT-1096,Sarah Fontaine,Marketing,Content manager,CDI,2018-07-06,50700,100,Léa Haddad,Nantes
